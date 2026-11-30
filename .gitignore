@@ -1,0 +1,13 @@
+**/bin/
+**/obj/
+**/__pycache__/
+*.log
+*.dll
+*.bundle
+*.png
+/Build/FinishShader/Library/
+/Build/FinishShader/Temp/
+/Build/FinishShader/Logs/
+/Build/FinishShader/UserSettings/
+/Build/FinishShader/obj/
+/dist/

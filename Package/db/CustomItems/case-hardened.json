@@ -1,0 +1,226 @@
+{
+  "5949af0a411947654f694920": {
+    "itemTplToClone": "59d6088586f774275f37482f",
+    "parentId": "5447b5f14bdc2d61278b4567",
+    "handbookParentId": "5b5f78fc86f77409407a7f90",
+    "handbookPriceRoubles": 88539,
+    "fleaPriceRoubles": 88539,
+    "locales": {
+      "en": {
+        "name": "Kalashnikov AKM 7.62x39 assault rifle (Case Hardened)",
+        "shortName": "AKM (Case Hardened)",
+        "description": "The AKM (Avtomát Kaláshnikova Modernizírovanny - Kalashnikov's Automatic Rifle Modernised) 7.62x39mm automatic rifle was adopted in 1959 to replace AK as a standard service weapon of the Soviet Army. Main differences compared to AK: enhanced accuracy range, lower weight, new stock, trigger, hammer retarder, muzzle compensator, and other design changes aimed at improving the efficiency of the rifle.\n\nIt has been color case-hardened through the application of wood charcoal at high temperatures.\n\n<i>A little color never hurt anyone</i>"
+      },
+      "ch": {
+        "name": "AKM 7.62x39 突击步枪 (Case Hardened)",
+        "shortName": "AKM (Case Hardened)",
+        "description": "AKM（即俄语“卡拉什尼科夫自动步枪改进型”的缩写）7.62x39 毫米突击步枪于 1959 年装备苏军，替换地面部队装备的早期型号 AK 步枪。改进型号与早期 AK 的主要区别在于提升精度、降低整体重量；换装新款枪托、扳机与阻铁组件；加装全新膛口防跳装置。系列升级有效提升了 AKM 的作战效能。\n\n通过木炭在高温下的应用，这把武器已被彩色表面淬火。\n\n<i>一点彩色痕迹无伤大雅</i>"
+      },
+      "jp": {
+        "name": "Kalashnikov AKM 7.62x39 アサルトライフル (Case Hardened)",
+        "shortName": "AKM (Case Hardened)",
+        "description": "AKM (Avtomát Kaláshnikova Modernizírovanny - カラシニコフ自動小銃 改良版) は、1959年にソビエト陸軍の制式装備として従来の AK の代替として採用された。 AK との主な違いは、改良された精度射程、重量、ストック、引き金、ハンマー、マズルコンペンセイター、その他ライフルの能力を向上させることを目的とした設計変更が施されている\n\n高温の木炭を使った彩色による表面硬化処理が施されている。\n\n<i>少しぐらい派手でも、誰も困りはしない</i>"
+      }
+    },
+    "overrideProperties": {
+      "Prefab": {
+        "path": "hawks_ch_akm_container.bundle",
+        "rcid": ""
+      },
+      "BackgroundColor": "violet",
+      "CanSellOnRagfair": false
+    }
+  },
+  "3cd9f32aa54d3ee6d78c2824": {
+    "itemTplToClone": "5ac66bea5acfc43b321d4aec",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "handbookPriceRoubles": 5805,
+    "fleaPriceRoubles": 5805,
+    "locales": {
+      "en": {
+        "name": "AK-103 7.62x39 30-round magazine (Case Hardened)",
+        "shortName": "AK-103 (Case Hardened)",
+        "description": "A 30-round bakelite Izhmash magazine for 7.62x39 ammo, for AK-103 and compatible systems. Can also be supplied with .366 TKM ammo for use with the corresponding caliber AK-compatible weapons.\n\nFor some reason, this one is made of metal. The blued finish makes it look even cooler."
+      },
+      "ch": {
+        "name": "7.62x39 AK-103 30发弹匣 (Case Hardened)",
+        "shortName": "AK-103 (Case Hardened)",
+        "description": "伊孜玛什军工厂 (Izhmash) 制造的 30 发 7.62x39 规格胶木弹匣，适用于 AK-103 或其他兼容系统。尽管可装填 .366 TKM 弹药为对应的民用武器供弹，但 .366 TKM 弹药与 7.62x39 枪械不通用，也无法发射。\n\n不知为何是金属制作的。经过烤蓝工艺更炫酷了。"
+      },
+      "jp": {
+        "name": "AK-103 7.62x39 30-round magazine (Case Hardened)",
+        "shortName": "AK-103 (Case Hardened)",
+        "description": "A 30-round bakelite Izhmash magazine for 7.62x39 ammo, for AK-103 and compatible systems. Can also be supplied with .366 TKM ammo for use with the corresponding caliber AK-compatible weapons.\n\nなぜか金属でできている。ブルーイング仕上げで、さらに格好良くなった。"
+      }
+    },
+    "overrideProperties": {
+      "Prefab": {
+        "path": "hawks_ch_mag.bundle",
+        "rcid": ""
+      },
+      "BackgroundColor": "violet",
+      "CanSellOnRagfair": false
+    }
+  },
+  "0bb7da8d3a6534d35d5918cb": {
+    "itemTplToClone": "59d6514b86f774171a068a08",
+    "parentId": "55818a594bdc2db9688b456a",
+    "handbookParentId": "5b5f757486f774093e6cb507",
+    "handbookPriceRoubles": 7704,
+    "fleaPriceRoubles": 7704,
+    "locales": {
+      "en": {
+        "name": "AKM wooden stock (Case Hardened)",
+        "shortName": "AKM wood (Case Hardened)",
+        "description": "A standard-issue wooden 6P1 Sb.5 stock for AKM automatic rifles, manufactured by Izhmash.\n\nThe blued finish makes it look even cooler."
+      },
+      "ch": {
+        "name": "AKM 木制枪托 (Case Hardened)",
+        "shortName": "6P1 Sb.5 (Case Hardened)",
+        "description": "Izhmash 制造的 AKM 标准木制枪托（GRAU 编号：6P1 Sb.5）。\n\n经过烤蓝工艺更炫酷了。"
+      },
+      "jp": {
+        "name": "AKM wooden stock (Case Hardened)",
+        "shortName": "AKM wood (Case Hardened)",
+        "description": "A standard-issue wooden 6P1 Sb.5 stock for AKM automatic rifles, manufactured by Izhmash.\n\nブルーイング仕上げで、さらに格好良くなった。"
+      }
+    },
+    "overrideProperties": {
+      "Prefab": {
+        "path": "hawks_ch_stock.bundle",
+        "rcid": ""
+      },
+      "BackgroundColor": "violet",
+      "CanSellOnRagfair": false
+    }
+  },
+  "29af9e797c2fa8be5e9447f9": {
+    "itemTplToClone": "59d6507c86f7741b846413a2",
+    "parentId": "55818a304bdc2db5418b457d",
+    "handbookParentId": "5b5f764186f77447ec5d7714",
+    "handbookPriceRoubles": 3042,
+    "fleaPriceRoubles": 3042,
+    "locales": {
+      "en": {
+        "name": "AKM dust cover (Case Hardened)",
+        "shortName": "AKM DC (Case Hardened)",
+        "description": "A standard-issue 6P1 0-1 dust cover for AKM automatic rifles, manufactured by Izhmash.\n\nThe blued finish makes it look even cooler."
+      },
+      "ch": {
+        "name": "AKM 防尘盖 (Case Hardened)",
+        "shortName": "6P1 0-1 (Case Hardened)",
+        "description": "Izhmash 制造的 AKM 自动步枪标配防尘盖，GRAU 编号：6P1 0-1。\n\n经过烤蓝工艺更炫酷了。"
+      },
+      "jp": {
+        "name": "AKM dust cover (Case Hardened)",
+        "shortName": "AKM DC (Case Hardened)",
+        "description": "A standard-issue dust cover for AKM automatic rifles, manufactued by Izhmash.\n\nブルーイング仕上げで、さらに格好良くなった。"
+      }
+    },
+    "overrideProperties": {
+      "Prefab": {
+        "path": "hawks_ch_cover.bundle",
+        "rcid": ""
+      },
+      "BackgroundColor": "violet",
+      "CanSellOnRagfair": false
+    }
+  },
+  "3ec597e2aa0cb7183ce84165": {
+    "itemTplToClone": "59d64fc686f774171b243fe2",
+    "parentId": "550aa4bf4bdc2dd6348b456b",
+    "handbookParentId": "5b5f724c86f774093f2ecf15",
+    "handbookPriceRoubles": 1824,
+    "fleaPriceRoubles": 1824,
+    "locales": {
+      "en": {
+        "name": "AKM 7.62x39 muzzle brake-compensator (Case Hardened)",
+        "shortName": "AKM (Case Hardened)",
+        "description": "A standard Izhmash-produced 6P1 0-14 muzzle brake-compensator for AKM automatic rifles and weapon systems based on it.\n\nThe blued finish makes it look even cooler."
+      },
+      "ch": {
+        "name": "AKM 7.62x39 膛口制退器 (Case Hardened)",
+        "shortName": "6P1 0-14 (Case Hardened)",
+        "description": "Izhmash 公司制造的 AKM 标配膛口制退器（GRAU 编号：6P1 0-14），可用于其它兼容的武器系统。\n\n经过烤蓝工艺更炫酷了。"
+      },
+      "jp": {
+        "name": "AKM 7.62x39 muzzle brake-compensator (Case Hardened)",
+        "shortName": "AKM (Case Hardened)",
+        "description": "A standard Izhmash-produced 6P1 0-14 muzzle brake-compensator for AKM automatic rifles and weapon systems based on it.\n\nブルーイング仕上げで、さらに格好良くなった。"
+      }
+    },
+    "overrideProperties": {
+      "Prefab": {
+        "path": "hawks_ch_brake.bundle",
+        "rcid": ""
+      },
+      "BackgroundColor": "violet",
+      "CanSellOnRagfair": false
+    }
+  },
+  "da1da2ddf5c33b3b3bb15e82": {
+    "itemTplToClone": "59d64ec286f774171d1e0a42",
+    "parentId": "56ea9461d2720b67698b456f",
+    "handbookParentId": "5b5f760586f774093e6cb509",
+    "handbookPriceRoubles": 6165,
+    "fleaPriceRoubles": 6165,
+    "locales": {
+      "en": {
+        "name": "AKM gas tube (Case Hardened)",
+        "shortName": "AKM gas (Case Hardened)",
+        "description": "A standard 6P1 Sb.1-2 gas tube for AKM automatic rifles. Gas tubes channel the travel direction of gas piston.\n\nThe blued finish makes it look even cooler."
+      },
+      "ch": {
+        "name": "AKM 导气管 (Case Hardened)",
+        "shortName": "AKM导气 (Case Hardened)",
+        "description": "AKM 突击步枪标配的导气管部件（GRAU 编号：6P1 Sb.1-2）。导气管引导火药气体的流向，配合活塞完成复进动作。\n\n经过烤蓝工艺更炫酷了。"
+      },
+      "jp": {
+        "name": "AKM ガスチューブ (Case Hardened)",
+        "shortName": "AKM ガスチューブ (Case Hardened)",
+        "description": "AKM用の標準的な6P1 Sb.1-2ガスチューブ。ガスピストンの動きを案内する。\n\nブルーイング仕上げで、さらに格好良くなった。"
+      }
+    },
+    "overrideProperties": {
+      "Prefab": {
+        "path": "hawks_ch_gas.bundle",
+        "rcid": ""
+      },
+      "BackgroundColor": "violet",
+      "CanSellOnRagfair": false
+    }
+  },
+  "73d40210f777f18c10773604": {
+    "itemTplToClone": "59d64f2f86f77417193ef8b3",
+    "parentId": "55818a104bdc2db9688b4569",
+    "handbookParentId": "5b5f75e486f77447ec5d7712",
+    "handbookPriceRoubles": 2424,
+    "fleaPriceRoubles": 2424,
+    "locales": {
+      "en": {
+        "name": "AKM wooden handguard (Case Hardened)",
+        "shortName": "AKM wood (Case Hardened)",
+        "description": "A standard Izhmash-produced 6P1 Sb.6-1 wooden AKM handguard.\n\nThe blued finish makes it look even cooler."
+      },
+      "ch": {
+        "name": "AKM 木制护木 (Case Hardened)",
+        "shortName": "6P1 Sb.6-1 (Case Hardened)",
+        "description": "Izhmash 制造的 AKM 标配木制护木（GRAU 编号：6P1 Sb.6-1）。\n\n经过烤蓝工艺更炫酷了。"
+      },
+      "jp": {
+        "name": "AKM wooden handguard (Case Hardened)",
+        "shortName": "AKM wood (Case Hardened)",
+        "description": "A standard Izhmash-produced 6P1 Sb.6-1 wooden AKM handguard.\n\nブルーイング仕上げで、さらに格好良くなった。"
+      }
+    },
+    "overrideProperties": {
+      "Prefab": {
+        "path": "hawks_ch_handguard.bundle",
+        "rcid": ""
+      },
+      "BackgroundColor": "violet",
+      "CanSellOnRagfair": false
+    }
+  }
+}

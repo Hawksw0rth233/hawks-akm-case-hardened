@@ -1,0 +1,92 @@
+{
+  "manifest": [
+    {
+      "key": "hawks_ch_receiver_geometry.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "hawks_ch_akm_container.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/audio/banks/akm.bundle",
+        "assets/content/audio/banks/vpo209.bundle",
+        "assets/content/audio/blendoptions/assets.bundle",
+        "assets/content/audio/weapons/ak74.bundle",
+        "assets/content/audio/weapons/akm.bundle",
+        "assets/content/audio/weapons/akm/instrumental.bundle",
+        "assets/content/audio/weapons/akm/vpo209.bundle",
+        "assets/content/audio/weapons/generic",
+        "assets/content/items/mods/handguards/handguard_ak_izhmash_akm_std_wood_textures.bundle",
+        "assets/content/items/mods/handguards/handguard_ak_molot_vepr_km_vpo_136_lod0_textures.bundle",
+        "assets/content/items/mods/handguards/handguard_ak_molot_vepr_km_vpo_209_textures.bundle",
+        "assets/content/items/mods/stocks/stock_akms_izhmash_akms_std_textures.bundle",
+        "assets/content/items/mods/stocks/stock_akms_izhmash_akmsn_std_textures.bundle",
+        "assets/content/weapons/additional_hands/client_assets.bundle",
+        "assets/content/weapons/akm/client_assets.bundle",
+        "assets/content/weapons/akm/textures/client_assets.bundle",
+        "assets/content/weapons/akm/weapon_molot_akm_vpo_209_366tkm_container.bundle",
+        "assets/content/weapons/animations/simple_animations.bundle",
+        "assets/content/weapons/animations/spirit_animations.bundle",
+        "assets/content/weapons/weapon_root_anim_fix.bundle",
+        "assets/content/weapons/wip/kibas tuning prefabs/muzzlejets_templates/default_assets.bundle",
+        "assets/systems/effects/heathaze/defaultheathaze.bundle",
+        "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+        "assets/systems/effects/smoke.bundle",
+        "cubemaps",
+        "shaders",
+        "hawks_ch_receiver_geometry.bundle"
+      ]
+    },
+    {
+      "key": "hawks_ch_mag.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "hawks_ch_stock.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "hawks_ch_cover.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "hawks_ch_brake.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/systems/effects/smoke.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "hawks_ch_gas.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/items/mods/handguards/handguard_ak_izhmash_akm_std_wood_textures.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "hawks_ch_handguard.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/items/mods/handguards/handguard_ak_izhmash_akm_std_wood_textures.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    }
+  ]
+}
